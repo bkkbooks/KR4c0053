@@ -1,0 +1,488 @@
+canonical_identifier: bkk:krp/KR4c0053/bkk/v1/markers/3
+seq: 3
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4c0053_SBCK_003-1a01}
+  - {type: variant, offset: 0, length: 1, content: 唐, WYG: 欽定四庫全書}
+  - {type: page-break, offset: 0, content: '', id: KR4c0053_WYG_003-1a, image: WYG1078/WYG1078-0019c.png}
+  - {type: variant, offset: 4, length: 1, content: 詩, WYG: ''}
+  - {type: variant, offset: 6, length: 1, content: 卷, WYG: 巻}
+  - {type: variant, offset: 8, length: 0, content: '', WYG: 唐張籍撰}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4c0053_SBCK_003-1a02}
+  - {type: indent, offset: 0, content: 　, id: KR4c0053_krp_003-bkkind1}
+  - {type: variant, offset: 2, length: 0, content: '', WYG: 律詩薊北旅思日日望鄉國空謌白紵詞長因送人處憶得別家時失意還獨語多愁祇自知客亭門外栁折盡向南枝江南春江南楊桞春日暖地無塵渡口過新雨夜來生白蘋晴沙鳴乳燕芳樹醉遊人向晚青山下誰家祭水神西樓望月城西樓上月復是雪晴時寒夜共來望思鄉獨下遲幽光落氷塹淨色遍霜枝明日去千里此中還別離别鶴雙鶴出雲谿分飛各自迷空巢在松頂折羽落江泥㝷水終不飲逢林亦未栖别離應易老萬里兩凄凄江陵孝女孝女獨垂髪少年惟一身無家空托墓主祭不從人相弔有行客起廬無舊鄰江頭聞哭處寂寞楚花春送宫人入道舊寵昭陽裏㝷仙此最稀名初出宫籍身未稱霞衣已別歌舞綴長隨鸞鶴飛中官看入洞空駕玉輪歸送越客見說孤帆去東南到㑹稽春雲剡溪口殘月鏡湖西水鶴沙邉立山鼯竹裏啼謝家曽住處煙洞入應迷贈辟榖者學得飡霞法逢人與小還身輕曽試鶴力弱未離山無食犬猶在不耕牛自閒朝朝空潄水叩齒草堂間思江南舊遊江皋三月時花發石楠枝歸客應無數春山自不知獨行愁道逺回信畏家移楊栁東西渡茫茫欲問誰夜到漁家漁家在江口潮水入柴扉行客欲投宿主人猶未歸竹深村路逺月出釣船稀遥見㝷沙岸春風動草衣送邉客揚旌過隴頭隴水向西流塞路依山逺戍城逢笛秋寒沙隂漫漫疲馬去悠悠為問征行將誰封定逺侯不食姑何年山裡住已作緑毛身䕶氣常稀語存思自見神養龜同不食留藥任生塵要問西王母仙中第㡬人古苑杏花廢苑杏花在行人愁到時獨開新塹底半露舊燒枝晚色連荒轍低隂覆折碑茫茫古陵下春盡又誰知送流人獨向長城北黄雲暗塞天流民屬邉將舊業作公田擁雪添軍壘收氷當井泉知君住應老須記别鄉年宿臨江驛楚驛南渡口夜深來客稀月明見潮上江靜覺鷗飛旅宿今已逺此行殊未歸離家久無信又聽搗寒衣送蠻客借問炎州客天南㡬日行江連惡谿路山遶夜郎城栁葉瘴雲濕桂叢蠻鳥聲知君却迴日記得早梅生襄國别友曉色荒城下相看秋草時獨遊無定計不欲道来期別處去家逺愁中驅馬遲歸人渡煙水遥映野棠枝送逺客南原相送處秋水草還生同作憶鄉客如今分路行因誰寄歸信漸逺問前程明日重陽節無人上古城山中贈日南僧獨向雙峯老松門閉兩涯翻經上蕉葉掛衲落藤花甃石新開井穿林自種茶時逢海南客蠻語問誰家征西將黄沙北風起半夜又翻營戰馬雲中宿探人氷上行深山旗未展隂磧鼔無聲幾道征西將同收碎葉城寄友人憶在江南日同遊三月時採茶㝷逺澗闘鴨向春池送客沙頭宿招僧竹裏碁如今各千里無計得相隨送防秋將白首征西將猶能射㦸支元戎選部曲軍吏換旌旗逐虜招降逺開邊舊壘移重收隴外地應似漢家時律僧苦行長不出清羸最少年持齋唯一食講律豈曽眠避草毎移徑濾䖝還入泉從來天竺法到此㡬人傳答僧拄杖靈藤為拄杖白淨色如銀得自高僧手將扶病客身春遊不騎馬夜㑹亦呈人持此歸山去深宜戴角巾靈都觀李道士山觀雨來靜遶屋瓊草春素書天上字花洞古時人泥竈煑靈液掃壇朝玉真㡬迴遊閬苑青節亦隨身送韋評事歸華隂三峯西面住出見世人稀老大誰相識恓惶又獨歸掃窓秋菌落開篋夜蛾飛若向雲中伴還應著褐衣送閩僧㡬夏京城住今朝獨逺歸脩行四分律護淨七條衣谿寺黄橙熟沙田紫芋肥九龍潭上路同去客應稀送海客歸舊島海上去應逺蠻家雲島孤竹船來桂府山市賣魚鬚入國自獻寳逢人多贈珠却歸春洞口斬象祭天呉登咸陽寺北樓高秋原上寺下馬一登臨渭水西來直秦山南去深舊宫人不住荒碣路難㝷日暮涼風起蕭條多逺心送從弟戴𤣥往蘓州楊栁閶門路悠悠水岸斜乗舟向山寺著屐到漁家夜月紅柑樹秋風白藕花江天詩景好迴日莫令賖送朱慶餘及第歸越東南歸路逺㡬日到鄉中有寺山皆遍無家水不通湖聲蓮葉雨野氣稻花風州縣知名久爭邀與客同過賈島野居青門坊外住行坐見南山此地去人逺知君終日閒蛙聲籬落下草色戸庭間好是經過處唯愁暮獨還酬韓庶子西街幽僻處正與懶相宜㝷寺獨行逺借書常送遲家貧無易事身病是閒時寂寞誰相問祇應君自知贈姚合少府病來辭赤縣案上有丹經為客燒茶竈教兒掃竹亭詩成添舊巻酒盡卧空缾闕下今遺逸誰瞻隱士星送僧遊五臺兼謁李司空逺去見雙節因行上五臺化樓侵曉出雪路向春開邊寺連烽去胡兒聽法來定知巡禮後解夏始應迴送鄭才歸寧桂檝綵為衣行當令節歸夜潮迷浦逺晝雨見人稀野艾到時熟江鷗泊處飛離琴一奏罷山雨靄餘暉送李評事遊越未習風塵事初為呉越遊露沾湖草濕日照海山秋梅市門何在蘭亭水尚流西陵待潮處知汝不勝愁閑居東城南陌塵紫幰與朱輪盡說無多事能閑有㡬人唯教推甲子不信守庚申誰見衡門裏終朝自在貧寄昭應王中丞借得西街宅開門渭水頭長貧唯要健漸老不禁愁獨凭藤書案空閑竹酒鈎春風石甕寺作意共君遊酬孫洛陽家貧相住逺齋館入時稀獨坐看書巻閒行著褐衣早蟬庭笋老新雨徑莎肥各離争名地無人見是非送人任濟隂黄綬在腰下知君非旅行將書報舊里留褐與諸生贈別盡沽酒惜歡多出城春風濟水上候吏聽車聲晚春過崔駙馬東園閑園多好風不意在街東早早詩名逺長長酒性同竹香新雨後鶯語落花中莫遣經過少年光漸覺空夏日閑居多病逢迎少閑居又一年藥看辰日合茶過夘時煎草長晴來地䖝飛晚後天此時幽步逺不覺到山邊晚秋閑居獨坐高秋晚蕭條是逺思家貧常畏客身老轉憐兒萬種盡閑事一生能㡬時從來疎懶性應祇有僧知和陸司業習静寄所知幽室獨焚香清晨下未央山開登竹閣僧到出茶堂收拾新琴譜㝷封舊藥方逍遥無别事不似在班行酬韓祭酒雨中見寄雨中愁不出隂黒盡連宵屋濕唯添漏泥深未放潮無蒭憐馬瘦少食信兒嬌聞道韓夫子還同此寂寥和裴僕射移官言志身在勤勞地常思放曠時功成歸聖主位重委羣司看壘臺邉石閑吟篋裏詩蒼生正瞻望難與故山期酬白二十二舍人早春曲江見招曲江氷欲盡風日已恬和栁色看猶淺泉聲覺漸多紫蒲生濕岸青鴨戲新波仙掖高情客相招共一過和周賛善聞子䂓秦城啼楚鳥逺思更紛紛况是街西夜偏當雨裏聞應投最高樹似隔數層雲此處誰能聽遥知獨有君送李騎曹靈州歸覲翩翩出上京㡬日到邉城漸覺風沙起還將弓箭行席箕侵路暗野馬見人驚軍府知歸慶應教數騎迎寒食夜寄姚侍御貧官多寂寞不異野人居作酒和山藥教兒冩道書五湖歸去逺百事病來疎况憶同懷者寒庭月上初題清徹上人院古寺臨壇久松間别起堂看添浴佛水自合讀經香愛養無家客多傳得效方遇齋長不出坐卧一繩牀和裴司空即事通簡舊僚肅肅上台坐四方皆仰風當朝奉明政早日立元功獨對赤墀下宻宣黄閣中猶聞動高韻思與舊僚同使回留別襄陽李司空江亭寒日晚絃筦有離聲從此一筵別獨為千里行遲遲戀恩德役役限公程迴首吟新句霜雲滿楚城經王處士原居舊宅誰相近唯僧近竹關庭閑雲滿井窓曉雪通山來客半留宿借書多寄還明時未中歳莫便一生閑不食仙姑山居寂寂花枝裏草堂唯素琴因山曽改姓見客不言心月出溪路靜鶴鳴雲樹深丹砂如可學便欲住幽林江頭晚步隨江逺來帆過眼頻試㝷新住客少見故鄉人回首憐歸翼長吟任此身應同南浦鴈更見嶺頭春寄孫冲主簿公低折滄洲簿無書整兩春馬從同事借妻怕罷官貧道僻收閒藥詩高笑古人仍聞長吏奏表乞鎖㕔頻贈任懶未肯求科第深坊且隱居勝逰㝷野客高卧看兵書㸃藥醫閑馬分泉灌逺蔬漢庭無得意誰擬薦相如舊宫人歌舞梁州女歸時白髪生全家没蕃地無處問鄉程宫錦不傳様御香空記名一身難自遂愁逐路人行春日留别逰人欲别離醉後對花枝看却春將晚莫輕年少時臨行記分處回首更相思各向天涯去重來未有期没蕃故人前年伐月支城上没全師蕃漢斷消息死生長别離無人收廢帳歸馬識殘旗欲祭疑君在天涯哭此時望行人秋風窓下起旅鴈向南飛日日出門望家家行客歸無因見邊使空待寄寒衣獨倚青樓暮烟深鳥雀稀宿江店野店臨西浦門前有橘花停燈待賈客賣酒與漁家夜靜秋江白路迴山月斜閑㝷泊船處潮落見平沙薊北春懷𣺌渺水雲外别來音信稀因逢過江使却寄在家衣問路更愁逺逢人空說歸今朝薊城北又見塞鴻飛霅溪西亭晚望霅水碧悠悠西亭栁岸頭夕隂生逺岫斜照逐迴流此地動歸思逢人方倦遊呉興耆舊盡空見白蘋洲冬夕寒蛩獨罷織相續鴈猶鳴月色平窓入鄉心半夜生不成高枕夢復作遶堦行迴首嗟淹泊城頭北斗横山中秋夜寂寂山景静幽人歸卧遲移琴當月下漉酒對花時新露冷茒席暗泉衝竹籬西峯採藥伴此夕恨無期聽夜泉細泉深處落夜久漸聞聲獨起出門聽欲㝷當澗行還疑隔林逺復畏有風生月下堪留此無人共到明夜宿黑竈溪夜到碧溪裏無人秋月明逢幽更移宿取伴亦探行花下紅泉色雲西乳鶴聲明朝記歸處石上自書名贈同谿客幽居得相近煙景毎寥寥共伐臨谿樹同為過水橋自教青鶴舞分採紫芝苗更愛南峯住㝷君路恐遥出塞秋塞雪初下將軍逺出師分營長記火放馬不收旗月冷邉帷濕沙昏夜探遲征人皆白首誰見凱歌時嶺外逢故人過嶺萬餘里旅逰經此稀相逢去家逺共說幾時歸海上見花發瘴中唯鳥飛炎州望鄉伴自識北人衣送閑師歸江南徧住江南寺隨縁到上京多生脩律業外學得詩名講殿偏追入齋家别請行青楓鄉路逺㡬日盡歸程贈箕山僧久住空林下長齋耳目清蒲團借客坐石甃憚人行似鶴難知性因山强號名時聞衣袖裏闇掐念珠聲送徐先生歸蜀日暮逺歸處雲間仙觀鐘唯持青玉牒獨立碧雞峯隂洞新生乳寒泉舊養龍㡬時因賣藥得向海邉逢寄紫閣隱者紫閣氣沉沉先生住處深有人時得見無路可相㝷野鹿伴茅屋秋猿守栗林唯應採靈藥更不別營心贈隱者先生已得道市井亦容身救病自行藥得錢多與人問年常不定傳法又非真毎見鄰翁說時時使鬼神登城寄王秘書聞君住鶴嶺西望自依依逺客偏相憶登城獨不歸十年為道侣㡬處共柴扉今日煙霞外人間得見稀舟行寄李湖州客愁無次第川路重辛勤􅇨宻行舟澁灣多轉檝頻薄逰空感惠失計自憐貧賴誦汀洲句時時慰逺人送南客行路雨翛翛青山盡海頭天涯人去逺嶺北水空流夜市連銅柱巢居屬象州來時舊相識誰向日南逰送友人歸山出山成白首重去結茅廬移石修廢井掃龕盛舊書開田留古樹分洞與僧居長在幽峯裏樵人見亦稀留别江陵王少府迢迢山上路病客獨行遲况此分襟日當君失意時寒林露逺驛晚燒獵荒陂别後空回首相逢未有期郢州贈別王七使君昔是詞狂客今為酒病夫强吟翻悵惘從醉不歡娯身世久成幻交親一半無郢城君莫厭猶較近京都送新羅使萬里為朝使離家今㡬年應知舊行路却上逺歸船夜泊避蛟窟朝炊求島泉悠悠到鄉國還望海西天題山中古祠春草空祠暮荒林鳥雀飛紀年碑石在經亂祭人稀野䑕縁朱帳隂塵蓋畫衣近聞潭水黒時見宿龍歸古樹古樹枝柯少枯來復幾春露根堪繫馬空腹定藏人蠧節莓苔老燒痕霹靂新若當江浦上行客祭為神漁陽將塞深沙草白都䕶領燕兵放火燒奚帳分旗築漢城下營看嶺勢㝷雪覺人行更向桑乾北擒王問磧名送南遷客去去逺遷客瘴中衰病身青山無限路白首不歸人海國戰騎象蠻州市用銀一家分㡬處誰見日南春和左司元郎中秋居十首選得閒坊住秋來樹木肥風前捲菌簟雨後脫荷衣野客留方去山童取藥歸非因入朝省過此出門稀又有地唯栽竹無池亦養鵞學書求墨跡釀酒愛朝和古鏡銘文淺神方謎語多居貧閒自樂豪客莫相過又閒來松菊地未省有埃塵直去多將藥朝回不訪人見僧收酒器迎客換紗巾更恐登清要難成自在身又自知清静好不要問時豪就石安琴枕穿松厭酒槽山情因月甚詩語入秋高身外無餘事唯應筆硯勞又閒堂新掃洒稱是早秋天書客多呈帖琴僧與合絃莎臺乗晚上竹院就涼眠終日無忙事還應似得仙又醉倚班藤杖閒眠癭木牀案頭行氣訣爐裏降真香尚儉經營少居閒意思長秋茶莫夜飲新自作松漿又毎憶舊山居新教上墨圖晚花迴地種好酒問人沽夜後開朝簿申前發省符為郎凡㡬歳已見白髭鬚又菊地纔通屐茶房不壘階憑醫看蜀藥寄信覓呉鞋盡得仙家法多隨道客齋本無榮辱意不是覺安}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-1b, image: WYG1078/WYG1078-0019d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-2a, image: WYG1078/WYG1078-0020a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-2b, image: WYG1078/WYG1078-0020b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-3a, image: WYG1078/WYG1078-0020c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-3b, image: WYG1078/WYG1078-0020d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-4a, image: WYG1078/WYG1078-0021a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-4b, image: WYG1078/WYG1078-0021b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-5a, image: WYG1078/WYG1078-0021c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-5b, image: WYG1078/WYG1078-0021d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-6a, image: WYG1078/WYG1078-0022a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-6b, image: WYG1078/WYG1078-0022b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-7a, image: WYG1078/WYG1078-0022c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-7b, image: WYG1078/WYG1078-0022d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-8a, image: WYG1078/WYG1078-0023a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-8b, image: WYG1078/WYG1078-0023b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-9a, image: WYG1078/WYG1078-0023c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-9b, image: WYG1078/WYG1078-0023d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-10a, image: WYG1078/WYG1078-0024a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-10b, image: WYG1078/WYG1078-0024b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-11a, image: WYG1078/WYG1078-0024c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-11b, image: WYG1078/WYG1078-0024d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-12a, image: WYG1078/WYG1078-0025a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-12b, image: WYG1078/WYG1078-0025b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-13a, image: WYG1078/WYG1078-0025c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-13b, image: WYG1078/WYG1078-0025d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-14a, image: WYG1078/WYG1078-0026a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-14b, image: WYG1078/WYG1078-0026b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-15a, image: WYG1078/WYG1078-0026c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-15b, image: WYG1078/WYG1078-0026d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-16a, image: WYG1078/WYG1078-0027a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-16b, image: WYG1078/WYG1078-0027b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-17a, image: WYG1078/WYG1078-0027c.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-17b, image: WYG1078/WYG1078-0027d.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-18a, image: WYG1078/WYG1078-0028a.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-18b, image: WYG1078/WYG1078-0028b.png}
+  - {type: page-break, offset: 2, content: '', id: KR4c0053_WYG_003-19a, image: WYG1078/WYG1078-0028c.png}
+  - {type: variant, offset: 3, length: 1, content: 律, WYG: 又林下無拘束閒吟放性靈好時閒藥竈高處置琴亭更選居山記唯㝷相鶴經初當授衣假無吏換門鈴又客散高齋晚東園景象偏晴明猶有蝶涼冷漸無蟬藤折霜來子蝸行雨後涎新詩纔上巻已得滿城傳思逺人野橋春水清橋上送君行去去人應老年年草自生出門看逺道無信向邉城楊栁别離處秋蟬今復鳴哭山中友人入雲遥便哭山友隔今生遶墓招魂魄鐫巖記姓名犬因無主瘠鶴為見人鳴長說能尸解多應别路行宿廣德寺寄從舅古寺客堂空開簾四面風移牀動栖鴿停燭聚飛䖝閑卧逐涼處逺愁生静中林西微月色思與寗家同宿邯鄲館寄馬磁州孤客到空館夜寒愁卧遲雖沽主人酒不似在家時㡬宿得歡笑如今成别離明朝行更逺迴望隔山陂逰襄陽山寺秋色江邉路煙霞若有期寺貧無利施僧老足慈悲薜荔侵禪窟蝦蟆占浴池閑逰殊未徧即是下山時酬裴僕射朝迴寄韓吏部獨愛南闗裏山晴竹杪風從容朝早退瀟洒客常通案曲新亭上移花逺寺中唯應有吏部詩酒毎相同}
+  - {type: page-break, offset: 3, content: '', id: KR4c0053_WYG_003-19b, image: WYG1078/WYG1078-0028d.png}
+  - {type: page-break, offset: 3, content: '', id: KR4c0053_WYG_003-20a, image: WYG1078/WYG1078-0029a.png}
+  - {type: page-break, offset: 3, content: '', id: KR4c0053_WYG_003-20b, image: WYG1078/WYG1078-0029b.png}
+  - {type: 'kr:newline', offset: 4, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl2}
+  - {type: line-break, offset: 4, content: '', id: KR4c0053_SBCK_003-1a03}
+  - {type: indent, offset: 4, content: 　　, id: KR4c0053_krp_003-bkkind2}
+  - {type: variant, offset: 8, length: 1, content: 雨, SBCK: 􅀨}
+  - {type: variant, offset: 8, length: 0, content: '', WYG: 秋日病中作由來病根淺易見藥功成曉日杵臼靜涼風衣服輕猶疑多氣力漸覺有心情獨倚紅藤杖時時堦上行早春病中羸病及年初心情不自如多申請假牒祇送賀官書幽徑獨行步白頭長懶梳更憐晴日色漸漸曖貧居送嚴大夫之桂州旌斾過湘潭幽竒得徧探渉城百越北行路九疑南有地多生桂無時不養蠶聽謌難辯曲風俗自相諳詠懷老去多悲事非唯見二毛眼昏書字大耳重覺聲高望月偏増思㝷山易發勞都無作官意賴得在閑曹使至藍谿驛寄太常王丞獨上七盤去峯巒轉轉稠雲中迷象鼻雨裏下箏頭水没荒橋路鴉啼古驛樓君今在城闕肯見此中秋贈海東僧别家行萬里自說過扶餘得學中州語能為外國書與醫收海􅇨持咒取龍魚更問同來伴天台㡬處居寄漢陽故人知君漢陽住煙樹逺重重歸使}
+  - {type: page-break, offset: 8, content: '', id: KR4c0053_WYG_003-21a, image: WYG1078/WYG1078-0029c.png}
+  - {type: page-break, offset: 8, content: '', id: KR4c0053_WYG_003-21b, image: WYG1078/WYG1078-0029d.png}
+  - {type: page-break, offset: 8, content: '', id: KR4c0053_WYG_003-22a, image: WYG1078/WYG1078-0030a.png}
+  - {type: variant, offset: 10, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: variant, offset: 10, length: 0, content: '', WYG: 發}
+  - {type: variant, offset: 11, length: 4, content: 盧嚴二給, WYG: 書燈下封同時買江塢今日別雲松欲問新移處青蘿最北峯送西安將萬里海西路茫茫邉草秋計程沙塞口望伴驛峯頭雪暗非時宿沙深獨去愁塞鄉人易老莫住近畨州題李山人幽居襄陽南郭外茅屋一書生無}
+  - {type: page-break, offset: 11, content: '', id: KR4c0053_WYG_003-22b, image: WYG1078/WYG1078-0030b.png}
+  - {type: 'kr:newline', offset: 16, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl3}
+  - {type: line-break, offset: 16, content: '', id: KR4c0053_SBCK_003-1a04}
+  - {type: variant, offset: 16, length: 12, content: 郊原飛雨至城闕濕雲埋迸點, WYG: 焚香坐有}
+  - {type: variant, offset: 27, length: 1, content: 點, SBCK: 􅀧}
+  - {type: variant, offset: 29, length: 11, content: 穿牖浮漚欲上堦偏滋解籜, WYG: 㝷}
+  - {type: substitution, offset: 35, original: 堦, replacement: 階, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0246}}
+  - {type: 'kr:newline', offset: 36, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl4}
+  - {type: line-break, offset: 36, content: '', id: KR4c0053_SBCK_003-1a05}
+  - {type: variant, offset: 41, length: 29, content: 併灑落花槐晚潤生琴匣新凉滿藥齋從容朝務退放曠掖曹乖盡日無來, WYG: 行畫苔藤杖細踏石笋鞋輕應笑風塵}
+  - {type: substitution, offset: 55, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
+  - {type: 'kr:newline', offset: 56, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl5}
+  - {type: line-break, offset: 56, content: '', id: KR4c0053_SBCK_003-1a06}
+  - {type: variant, offset: 71, length: 0, content: '', WYG: 區區逐世名早春}
+  - {type: substitution, offset: 71, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
+  - {type: variant, offset: 72, length: 41, content: 吟感所懷酬李僕射晚春見寄㦸戸動初晨鶯聲雨後頻虚庭淸氣在衆藥濕光新魚動芳池面苔侵老竹, WYG: 逰年長}
+  - {type: 'kr:newline', offset: 76, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl6}
+  - {type: line-break, offset: 76, content: '', id: KR4c0053_SBCK_003-1a07}
+  - {type: indent, offset: 76, content: 　　, id: KR4c0053_krp_003-bkkind3}
+  - {type: variant, offset: 83, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: 'kr:newline', offset: 84, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl7}
+  - {type: line-break, offset: 84, content: '', id: KR4c0053_SBCK_003-1a08}
+  - {type: substitution, offset: 85, original: 戸, replacement: 戶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4495}}
+  - {type: substitution, offset: 94, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4533}}
+  - {type: 'kr:newline', offset: 104, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl8}
+  - {type: line-break, offset: 104, content: '', id: KR4c0053_SBCK_003-1a09}
+  - {type: variant, offset: 114, length: 13, content: 教鋪甞酒䖏自問探花人獨此長, WYG: ''}
+  - {type: substitution, offset: 116, original: 甞, replacement: 嘗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0709}}
+  - {type: substitution, offset: 118, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
+  - {type: variant, offset: 121, length: 1, content: 探, SBCK: 􅊥}
+  - {type: 'kr:newline', offset: 124, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl9}
+  - {type: page-break, offset: 124, content: '', id: KR4c0053_SBCK_003-1b}
+  - {type: 'kr:newline', offset: 124, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl10}
+  - {type: line-break, offset: 124, content: '', id: KR4c0053_SBCK_003-1b01}
+  - {type: variant, offset: 129, length: 0, content: '', WYG: 獨宜作冷官從來閑坐慣漸覺出門難樹影新猶薄池光晚尚寒遥聞有花發騎馬暫行看贈太常王建藤杖笋鞋蠻藤剪為杖楚笋結成鞋稱與詩人用堪隨禮寺齋㝷花入}
+  - {type: variant, offset: 130, length: 28, content: 居欲過春今朝聽高韻忽覺離埃塵憶盧常侍寄華山鄭隱者獨住三峰, WYG: 徑步月}
+  - {type: 'kr:newline', offset: 144, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl11}
+  - {type: line-break, offset: 144, content: '', id: KR4c0053_SBCK_003-1b02}
+  - {type: indent, offset: 144, content: 　　, id: KR4c0053_krp_003-bkkind4}
+  - {type: variant, offset: 148, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: 'kr:newline', offset: 154, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl12}
+  - {type: line-break, offset: 154, content: '', id: KR4c0053_SBCK_003-1b03}
+  - {type: variant, offset: 159, length: 55, content: 年深學煉丹一間松葉屋數片石花冠酒待山中飲琴將洞裏彈開門移逺竹剪草出幽蘭荒璧通泉架晴崖曬藥壇寄知騎省客長向白雲㸔, WYG: 寒堦以此持相贈君應愜素懷}
+  - {type: variant, offset: 160, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 174, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl13}
+  - {type: line-break, offset: 174, content: '', id: KR4c0053_SBCK_003-1b04}
+  - {type: 'kr:newline', offset: 194, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl14}
+  - {type: line-break, offset: 194, content: '', id: KR4c0053_SBCK_003-1b05}
+  - {type: variant, offset: 204, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: variant, offset: 206, length: 1, content: 騎, SBCK: 􅀐}
+  - {type: substitution, offset: 213, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3676}}
+  - {type: 'kr:newline', offset: 214, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl15}
+  - {type: line-break, offset: 214, content: '', id: KR4c0053_SBCK_003-1b06}
+  - {type: indent, offset: 214, content: 　　, id: KR4c0053_krp_003-bkkind5}
+  - {type: page-break, offset: 214, content: '', id: KR4c0053_WYG_003-23a, image: WYG1078/WYG1078-0030c.png}
+  - {type: variant, offset: 215, length: 0, content: '', WYG: 户部}
+  - {type: variant, offset: 219, length: 2, content: 平泉, WYG: 喜裴司空見招看雪南園新覆雪上宰曉來看誰共登春榭唯聞有地官色連山逺靜氣與竹偏寒高韻更相應寧同歌吹歡春日李舍人宅見兩省諸公唱和因書情即事又見帝城裏}
+  - {type: variant, offset: 222, length: 0, content: '', WYG: 風天氣和官閑人事少年長道情多紫掖發章句青闈更詠歌誰知常寂寞終日斷經過和裴司空以詩請刑部白侍郎雙鶴皎皎仙家鶴逺留閑宅中徘徊幽榭月嘹唳小亭風丞相西園好池塘夜水通欲將來放此賞望與賓同同錦州胡郎中清明日對雨西亭宴郡内開新火高齋雨氣清惜花邀客賞勸酒促歌聲共醉移芳席留歡閉暮城政閒方宴語琴筑任遥情}
+  - {type: page-break, offset: 222, content: '', id: KR4c0053_WYG_003-23b, image: WYG1078/WYG1078-0030d.png}
+  - {type: variant, offset: 223, length: 1, content: 近, WYG: 陵挽歌詞三首白日已昭昭干戈亦漸消迎師新出道從諫早臨朝佞倖威權薄忠良寵錫饒莊陵今一變無復白雲謡又觀風欲巡洛習戰日開池始改三年政旋聞七月期陵分内外使官具吉凶儀渭北新園路簫笳逺更悲又曉日龍車動秋風閶闔開行帷六宫出執紼萬方來慘慘郊原暮遲遲挽唱哀空山煙雨夕新栢遶陵臺水蕩漾空沙際虚明入逺天秋光照不極鳥色去無邉勢引長雲濶波輕片雪連江洲杳難測萬古覆蒼烟送安法師出郭見落日别君臨古津逺程無野寺宿處問何人原色不分路鍚聲遥隔塵山隂是家節猶及蕙蘭春寄靈一上人初歸雲門寺寒山白雲裏法侣自招攜竹逕通城下松門隔水西方同沃洲去不作武陵迷彷彿通仙處秋風是㑹稽夏日閒}
+  - {type: page-break, offset: 223, content: '', id: KR4c0053_WYG_003-24a, image: WYG1078/WYG1078-0031a.png}
+  - {type: page-break, offset: 223, content: '', id: KR4c0053_WYG_003-24b, image: WYG1078/WYG1078-0031b.png}
+  - {type: variant, offset: 225, length: 4, content: 李僕射有, WYG: 無事門多閉偏知夏日長早蟬聲寂寞新竹氣清涼閒對臨書案看移曬藥牀自憐歸未得猶}
+  - {type: page-break, offset: 225, content: '', id: KR4c0053_WYG_003-25a, image: WYG1078/WYG1078-0031c.png}
+  - {type: variant, offset: 229, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: 'kr:newline', offset: 230, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl16}
+  - {type: line-break, offset: 230, content: '', id: KR4c0053_SBCK_003-1b07}
+  - {type: variant, offset: 230, length: 118, content: 平地有淸泉伊南古寺邉漲池閑遶屋出野徧澆田舊隱離多日新鄰得幾年探幽皆一絶選勝又雙全門靜山光別園深竹影連斜分採藥徑直過釣魚船雞犬還應識雲霞頓覺鮮追思應不逺賞愛諒難偏此䖏堪長往遊人早共傳各當恩寄重歸卧恐無緣送鄭尚書出鎭南海逺鎭承新命王程不假催, WYG: 在}
+  - {type: substitution, offset: 242, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
+  - {type: substitution, offset: 243, original: 遶, replacement: 繞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0849}}
+  - {type: substitution, offset: 247, original: 徧, replacement: 遍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1294}}
+  - {type: 'kr:newline', offset: 250, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl17}
+  - {type: line-break, offset: 250, content: '', id: KR4c0053_SBCK_003-1b08}
+  - {type: variant, offset: 260, length: 1, content: 探, SBCK: 􅊥}
+  - {type: variant, offset: 268, length: 1, content: 雙, SBCK: 􅀟}
+  - {type: 'kr:newline', offset: 270, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl18}
+  - {type: line-break, offset: 270, content: '', id: KR4c0053_SBCK_003-1b09}
+  - {type: variant, offset: 276, length: 1, content: 深, SBCK: 􅀷}
+  - {type: variant, offset: 285, length: 1, content: 直, SBCK: 􅀡}
+  - {type: 'kr:newline', offset: 290, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl19}
+  - {type: line-break, offset: 290, content: '', id: KR4c0053_SBCK_003-1b10}
+  - {type: 'kr:newline', offset: 310, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl20}
+  - {type: page-break, offset: 310, content: '', id: KR4c0053_SBCK_003-2a}
+  - {type: 'kr:newline', offset: 310, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl21}
+  - {type: line-break, offset: 310, content: '', id: KR4c0053_SBCK_003-2a01}
+  - {type: substitution, offset: 311, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
+  - {type: variant, offset: 323, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: 'kr:newline', offset: 330, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl22}
+  - {type: line-break, offset: 330, content: '', id: KR4c0053_SBCK_003-2a02}
+  - {type: indent, offset: 330, content: 　　, id: KR4c0053_krp_003-bkkind6}
+  - {type: substitution, offset: 335, original: 鎭, replacement: 鎮, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3616}}
+  - {type: 'kr:newline', offset: 338, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl23}
+  - {type: line-break, offset: 338, content: '', id: KR4c0053_SBCK_003-2a03}
+  - {type: substitution, offset: 339, original: 鎭, replacement: 鎮, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3616}}
+  - {type: variant, offset: 350, length: 13, content: 爭路送恩賜併時來牙斾從城展, WYG: 老將鬢衰頭似雪行步急如風不怕騎生馬猶能挽硬弓}
+  - {type: 'kr:newline', offset: 358, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl24}
+  - {type: line-break, offset: 358, content: '', id: KR4c0053_SBCK_003-2a04}
+  - {type: variant, offset: 364, length: 157, content: 符到府𨳩蠻聲喧夜市海色浸潮臺畫角天邉月寒關嶺上梅共知公望重多是隔年廽徐州試反舌無聲夏木多好鳥偏知反舌名林幽還共宿時過即無聲竹外天空暁谿頭雨自晴居人宜寂寞深院益凄淸入霧暗相失當風閑易驚來年上林苑知爾最先鳴省試行不由徑田裏有㣲徑賢人不復行孰知求捷歩又恐異端生從易衆所欲安邪患亦生誰能逹大道共此竟前程子羽有遺跡孔門傳舊聲, WYG: 書封錦字手詔滿香筒}
+  - {type: variant, offset: 367, length: 1, content: 𨳩, SBCK: 􅄏}
+  - {type: substitution, offset: 367, original: 𨳩, replacement: 開, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3591}}
+  - {type: 'kr:newline', offset: 378, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl25}
+  - {type: line-break, offset: 378, content: '', id: KR4c0053_SBCK_003-2a05}
+  - {type: variant, offset: 378, length: 1, content: 畫, SBCK: 􅀞}
+  - {type: 'kr:newline', offset: 398, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl26}
+  - {type: line-break, offset: 398, content: '', id: KR4c0053_SBCK_003-2a06}
+  - {type: indent, offset: 398, content: 　　, id: KR4c0053_krp_003-bkkind7}
+  - {type: 'kr:newline', offset: 405, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl27}
+  - {type: line-break, offset: 405, content: '', id: KR4c0053_SBCK_003-2a07}
+  - {type: variant, offset: 419, length: 1, content: 宿, SBCK: 􅀫}
+  - {type: 'kr:newline', offset: 425, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl28}
+  - {type: line-break, offset: 425, content: '', id: KR4c0053_SBCK_003-2a08}
+  - {type: substitution, offset: 429, original: 暁, replacement: 曉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4362}}
+  - {type: substitution, offset: 430, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: variant, offset: 440, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 445, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl29}
+  - {type: line-break, offset: 445, content: '', id: KR4c0053_SBCK_003-2a09}
+  - {type: substitution, offset: 452, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
+  - {type: variant, offset: 459, length: 1, content: 苑, SBCK: 􅁐}
+  - {type: 'kr:newline', offset: 465, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl30}
+  - {type: line-break, offset: 465, content: '', id: KR4c0053_SBCK_003-2a10}
+  - {type: indent, offset: 465, content: 　　, id: KR4c0053_krp_003-bkkind8}
+  - {type: 'kr:newline', offset: 471, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl31}
+  - {type: page-break, offset: 471, content: '', id: KR4c0053_SBCK_003-2b}
+  - {type: 'kr:newline', offset: 471, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl32}
+  - {type: line-break, offset: 471, content: '', id: KR4c0053_SBCK_003-2b01}
+  - {type: substitution, offset: 474, original: 㣲, replacement: 微, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3560}}
+  - {type: substitution, offset: 485, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4507}}
+  - {type: 'kr:newline', offset: 491, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl33}
+  - {type: line-break, offset: 491, content: '', id: KR4c0053_SBCK_003-2b02}
+  - {type: 'kr:newline', offset: 511, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl34}
+  - {type: line-break, offset: 511, content: '', id: KR4c0053_SBCK_003-2b03}
+  - {type: variant, offset: 522, length: 130, content: 逢大君子士節自光明新城甲仗樓謝守起新樓西臨城角頭圗功百仗麗藏器五兵脩結構榱甍固虛明戸檻幽魚龍卷旗幟霜雪積戈矛暑雨熇蒸隔凉風宴位留地高形岀沒山静氣淸優睥睨斜光徹欄干宿靄浮芊芊秔稻色脉脉苑谿流郡化王丞相詩成沈隱侯居兹良得意殊勝峴山遊贈殷山人欎欎山中客知名四十年恓惶, WYG: 日}
+  - {type: 'kr:newline', offset: 531, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl35}
+  - {type: line-break, offset: 531, content: '', id: KR4c0053_SBCK_003-2b04}
+  - {type: indent, offset: 531, content: 　　, id: KR4c0053_krp_003-bkkind9}
+  - {type: 'kr:newline', offset: 536, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl36}
+  - {type: line-break, offset: 536, content: '', id: KR4c0053_SBCK_003-2b05}
+  - {type: substitution, offset: 555, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0760}}
+  - {type: 'kr:newline', offset: 556, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl37}
+  - {type: line-break, offset: 556, content: '', id: KR4c0053_SBCK_003-2b06}
+  - {type: substitution, offset: 563, original: 戸, replacement: 戶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4495}}
+  - {type: 'kr:newline', offset: 576, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl38}
+  - {type: line-break, offset: 576, content: '', id: KR4c0053_SBCK_003-2b07}
+  - {type: substitution, offset: 589, original: 岀, replacement: 出, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3195}}
+  - {type: substitution, offset: 592, original: 静, replacement: 靜, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4411}}
+  - {type: 'kr:newline', offset: 596, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl39}
+  - {type: line-break, offset: 596, content: '', id: KR4c0053_SBCK_003-2b08}
+  - {type: variant, offset: 603, length: 1, content: 宿, SBCK: 􅀫}
+  - {type: substitution, offset: 608, original: 秔, replacement: 粳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2317}}
+  - {type: variant, offset: 613, length: 1, content: 苑, SBCK: 􅁐}
+  - {type: substitution, offset: 614, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 616, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl40}
+  - {type: line-break, offset: 616, content: '', id: KR4c0053_SBCK_003-2b09}
+  - {type: 'kr:newline', offset: 636, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl41}
+  - {type: line-break, offset: 636, content: '', id: KR4c0053_SBCK_003-2b10}
+  - {type: indent, offset: 636, content: 　　, id: KR4c0053_krp_003-bkkind10}
+  - {type: 'kr:newline', offset: 640, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl42}
+  - {type: page-break, offset: 640, content: '', id: KR4c0053_SBCK_003-3a}
+  - {type: 'kr:newline', offset: 640, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl43}
+  - {type: line-break, offset: 640, content: '', id: KR4c0053_SBCK_003-3a01}
+  - {type: variant, offset: 653, length: 167, content: 獨隱寂寞性應便世業公侯籍生涯黍稷田藤懸讀書帳竹繫網魚船巳種千頭橘新𨳩數脉泉閑遊攜酒逺幽語向僧偏入洞題松過㸔花選石眠避喧長汨沒逢勝即留連自古多高跡如君少比肩耕耘旣辛苦章句巳流傳昔日交遊盛當時省閣賢同𫀆還共弊連轡毎推先講序居重席群儒願執鞭滿堂虛左待衆目望喬遷才異時難用情高道自全畏人顔慘澹踈物勢迍邅逹者聞知命吾生復禮玄深藏報恩劍久緝養生篇, WYG: ''}
+  - {type: 'kr:newline', offset: 660, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl44}
+  - {type: line-break, offset: 660, content: '', id: KR4c0053_SBCK_003-3a02}
+  - {type: 'kr:newline', offset: 680, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl45}
+  - {type: line-break, offset: 680, content: '', id: KR4c0053_SBCK_003-3a03}
+  - {type: variant, offset: 686, length: 1, content: 𨳩, SBCK: 􅄏}
+  - {type: substitution, offset: 686, original: 𨳩, replacement: 開, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3591}}
+  - {type: substitution, offset: 690, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
+  - {type: variant, offset: 692, length: 1, content: 攜, SBCK: 􅂝}
+  - {type: 'kr:newline', offset: 700, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl46}
+  - {type: line-break, offset: 700, content: '', id: KR4c0053_SBCK_003-3a04}
+  - {type: substitution, offset: 705, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3676}}
+  - {type: 'kr:newline', offset: 720, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl47}
+  - {type: line-break, offset: 720, content: '', id: KR4c0053_SBCK_003-3a05}
+  - {type: substitution, offset: 732, original: 旣, replacement: 既, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3216}}
+  - {type: 'kr:newline', offset: 740, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl48}
+  - {type: line-break, offset: 740, content: '', id: KR4c0053_SBCK_003-3a06}
+  - {type: variant, offset: 751, length: 1, content: 𫀆, SBCK: 􅂁}
+  - {type: substitution, offset: 757, original: 毎, replacement: 每, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4509}}
+  - {type: 'kr:newline', offset: 760, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl49}
+  - {type: line-break, offset: 760, content: '', id: KR4c0053_SBCK_003-3a07}
+  - {type: substitution, offset: 765, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: 'kr:newline', offset: 780, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl50}
+  - {type: line-break, offset: 780, content: '', id: KR4c0053_SBCK_003-3a08}
+  - {type: variant, offset: 793, length: 1, content: 慘, SBCK: 􅃤}
+  - {type: substitution, offset: 794, original: 澹, replacement: 淡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3894}}
+  - {type: variant, offset: 797, length: 1, content: 勢, SBCK: 􅀔}
+  - {type: 'kr:newline', offset: 800, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl51}
+  - {type: line-break, offset: 800, content: '', id: KR4c0053_SBCK_003-3a09}
+  - {type: variant, offset: 810, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 820, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl52}
+  - {type: line-break, offset: 820, content: '', id: KR4c0053_SBCK_003-3a10}
+  - {type: variant, offset: 822, length: 61, content: 衆夫笑經過郡守憐夕陽悲病鶴霜氣動飢鸇䖏士誰能薦窮途世所捐伯鸞甘寄食元淑苦無錢䇿蹇秋塵裏吟詩黃葉前故裘餘白領廢瑟㫁朱絃志氣終, WYG: ''}
+  - {type: 'kr:newline', offset: 840, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl53}
+  - {type: page-break, offset: 840, content: '', id: KR4c0053_SBCK_003-3b}
+  - {type: 'kr:newline', offset: 840, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl54}
+  - {type: line-break, offset: 840, content: '', id: KR4c0053_SBCK_003-3b01}
+  - {type: substitution, offset: 840, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
+  - {type: variant, offset: 853, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: 'kr:newline', offset: 860, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl55}
+  - {type: line-break, offset: 860, content: '', id: KR4c0053_SBCK_003-3b02}
+  - {type: substitution, offset: 877, original: 㫁, replacement: 斷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3747}}
+  - {type: 'kr:newline', offset: 880, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl56}
+  - {type: line-break, offset: 880, content: '', id: KR4c0053_SBCK_003-3b03}
+  - {type: variant, offset: 884, length: 85, content: 在逍遥任自然家貧念婚嫁身老戀雲煙放逸栖巖鹿淸虛飲露蟬鄭逃秦谷口嚴愛越溪邉霄漢予猶阻榮枯子不牽山城一相遇感激意難宣夏日可畏赫赫温風扇炎炎夏日徂火威馳􅒯野畏景鑠遥途勢矯翔陽翰, WYG: 誇定逺}
+  - {type: substitution, offset: 886, original: 遥, replacement: 遙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4468}}
+  - {type: 'kr:newline', offset: 900, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl57}
+  - {type: line-break, offset: 900, content: '', id: KR4c0053_SBCK_003-3b04}
+  - {type: 'kr:newline', offset: 920, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl58}
+  - {type: line-break, offset: 920, content: '', id: KR4c0053_SBCK_003-3b05}
+  - {type: substitution, offset: 922, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4465}}
+  - {type: 'kr:newline', offset: 940, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl59}
+  - {type: line-break, offset: 940, content: '', id: KR4c0053_SBCK_003-3b06}
+  - {type: indent, offset: 940, content: 　　, id: KR4c0053_krp_003-bkkind11}
+  - {type: 'kr:newline', offset: 944, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl60}
+  - {type: line-break, offset: 944, content: '', id: KR4c0053_SBCK_003-3b07}
+  - {type: substitution, offset: 946, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: substitution, offset: 962, original: 遥, replacement: 遙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4468}}
+  - {type: 'kr:newline', offset: 964, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl61}
+  - {type: line-break, offset: 964, content: '', id: KR4c0053_SBCK_003-3b08}
+  - {type: variant, offset: 964, length: 1, content: 勢, SBCK: 􅀔}
+  - {type: variant, offset: 970, length: 188, content: 分造化罏禁城千品獨黃道一輪孤落照頻空簟餘暉卷夕梧如何倦遊子中路獨踟蹰罔象得玄珠赤水今何䖏遺珠巳渺然離婁徒肆目罔象乃通玄皎潔因成性圎明不在泉暗中㸔夜色塵外照晴田無脛眞難掬懷疑寳易遷今朝搜擇得應免媚晴川和李僕射西園遇午歸閑䖏西庭敞四簷高眠著瑟枕散帙檢書籥印在休通客山晴好捲簾竹凉蠅到少藤暗蝶爭潜曉一作晚鵲頻驚喜踈蟬不許拈石苔生紫點欄藥吐紅尖虚坐詩情逺幽探道侣兼所營尚勝地雖儉復誰嫌, WYG: 張司業集巻三}
+  - {type: page-break, offset: 970, content: '', id: KR4c0053_WYG_003-25b, image: WYG1078/WYG1078-0031d.png}
+  - {type: variant, offset: 983, length: 1, content: 孤, SBCK: 􅀌}
+  - {type: 'kr:newline', offset: 984, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl62}
+  - {type: line-break, offset: 984, content: '', id: KR4c0053_SBCK_003-3b09}
+  - {type: 'kr:newline', offset: 1004, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl63}
+  - {type: line-break, offset: 1004, content: '', id: KR4c0053_SBCK_003-3b10}
+  - {type: indent, offset: 1004, content: 　　, id: KR4c0053_krp_003-bkkind12}
+  - {type: 'kr:newline', offset: 1009, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl64}
+  - {type: page-break, offset: 1009, content: '', id: KR4c0053_SBCK_003-4a}
+  - {type: 'kr:newline', offset: 1009, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl65}
+  - {type: line-break, offset: 1009, content: '', id: KR4c0053_SBCK_003-4a01}
+  - {type: substitution, offset: 1013, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
+  - {type: variant, offset: 1028, length: 1, content: 玄, SBCK: 􅀇}
+  - {type: 'kr:newline', offset: 1029, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl66}
+  - {type: line-break, offset: 1029, content: '', id: KR4c0053_SBCK_003-4a02}
+  - {type: substitution, offset: 1041, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3676}}
+  - {type: 'kr:newline', offset: 1049, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl67}
+  - {type: line-break, offset: 1049, content: '', id: KR4c0053_SBCK_003-4a03}
+  - {type: substitution, offset: 1051, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3262}}
+  - {type: substitution, offset: 1056, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0606}}
+  - {type: 'kr:newline', offset: 1069, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl68}
+  - {type: line-break, offset: 1069, content: '', id: KR4c0053_SBCK_003-4a04}
+  - {type: indent, offset: 1069, content: 　　, id: KR4c0053_krp_003-bkkind13}
+  - {type: 'kr:newline', offset: 1075, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl69}
+  - {type: line-break, offset: 1075, content: '', id: KR4c0053_SBCK_003-4a05}
+  - {type: substitution, offset: 1078, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
+  - {type: substitution, offset: 1079, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
+  - {type: 'kr:newline', offset: 1095, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl70}
+  - {type: line-break, offset: 1095, content: '', id: KR4c0053_SBCK_003-4a06}
+  - {type: variant, offset: 1104, length: 1, content: 簾, SBCK: 􅄕}
+  - {type: 'kr:newline', offset: 1115, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl71}
+  - {type: line-break, offset: 1115, content: '', id: KR4c0053_SBCK_003-4a07}
+  - {type: punctuation, offset: 1116, content: (, id: KR4c0053_krp_003-bkkpn1}
+  - {type: punctuation, offset: 1118, content: /, id: KR4c0053_krp_003-bkkpn2}
+  - {type: punctuation, offset: 1119, content: ), id: KR4c0053_krp_003-bkkpn3}
+  - {type: variant, offset: 1132, length: 1, content: 點, SBCK: 􅀧}
+  - {type: 'kr:newline', offset: 1136, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl72}
+  - {type: line-break, offset: 1136, content: '', id: KR4c0053_SBCK_003-4a08}
+  - {type: substitution, offset: 1138, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4533}}
+  - {type: variant, offset: 1144, length: 1, content: 探, SBCK: 􅊥}
+  - {type: 'kr:newline', offset: 1156, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl73}
+  - {type: line-break, offset: 1156, content: '', id: KR4c0053_SBCK_003-4a09}
+  - {type: 'kr:newline', offset: 1158, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl74}
+  - {type: page-break, offset: 1158, content: '', id: KR4c0053_SBCK_003-4b}
+  - {type: 'kr:newline', offset: 1158, content: '
+
+      ', id: KR4c0053_krp_003-bkkkrnewl75}
+  back: []
+hash: sha256:2b0f75fb85e36097d4cb4da1784c50bb38500c1953370167868895b746a30b2a
