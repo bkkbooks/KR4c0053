@@ -40,7 +40,6 @@ markers:
   - {type: variant, offset: 5, length: 2, content: 韋𨳩, WYG: 詩今日春風花滿宅入門行哭見靈帷送侯判官赴廣}
   - {type: page-break, offset: 5, content: '', id: KR4c0053_WYG_005-8a, image: WYG1078/WYG1078-0039a.png}
   - {type: variant, offset: 6, length: 1, content: 𨳩, SBCK: 􅄏}
-  - {type: substitution, offset: 6, original: 𨳩, replacement: 開, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3591}}
   - {type: variant, offset: 8, length: 0, content: '', WYG: 從軍年少才髙求自展將身萬里赴軍門辟書逺到開呈客公服新成著謝恩驛舫過江分白堠戍亭當嶺見紅旛海花蠻草連冬有行處無家不滿園答白杭州郡樓登望畫圖見寄畫得江城登望處寄來今日到長安乍驚物色從詩出更想工夫下手難將展書堂偏覺好每來朝士盡求看見君向此閒吟意肯恨當時作外官酬浙東元尚書見寄綾素越地繒紗紋様新逺封來寄學曹人便令裁製為時服頓覺光榮上病身應念此官為棄置獨能相賀更殷勤三千里外無由見海上東風又一春贈項斯端坐吟詩忘忍饑萬人中覔似君稀門連野水風長到驢放秋原夜不歸日煖剩收桑落葉天寒更著舊生衣曲江亭上頻頻見為愛鸕鷀雨裏飛贈趙將軍當年膽畧已縱横每見妖星氣不平身貴早登龍尾道功髙自破鹿頭城尋常得對論邊事委曲承恩掌内兵㑹取安西將報國凌烟閣上大書名送和蕃公主塞上如今無戰塵漢家公主出和親邑司猶屬宗卿寺冊號還同虜帳人九姓旗旛先引路一生衣服盡隨身氊城南望無迴日空見沙蓬水柳春寒食内宴二首朝光瑞氣滿宫樓綵纛魚龍四面稠廊下御㕑分冷食殿前香騎逐飛毬千官盡醉猶教坐百戲皆呈未放休共喜拜恩侵夜出金吾不敢問行由又城闕沈沈尚曉寒恩當冷節賜餘歡瑞煙深處開三殿香雨㣲時引百官寳樹樓前分繡幙綵花廊下映華欄宫筵戯樂年年別已得三迴對御看朝日勅賜櫻桃仙果人間都未有今朝忽見下天門捧盤小吏初宣勅當殿羣臣共拜恩日色遥分廊下座露香才出禁中園每年重此長先熟願得千春奉至尊太白老人日觀東峯幽客住竹巾藤帶亦逢迎暗脩黄籙無人見深種胡麻共犬行洞裏仙家常獨往壺中靈藥自為名春泉四面遶茅屋日日唯聞杵臼聲和裴司空酬滿城楊少尹聖朝偏重大司空人詠元和第一功擁節髙臨襄水上題詩逺入漢城中共驚向老多年别更憶登科舊日同誰不望歸丞相府江邊楊柳又秋風寄和州劉使君別離已久猶為郡閒向春風倒酒缾送客特過沙口堰看花多上水心亭曉來江氣連城白雨後山光滿郭青到此詩情應更逺醉中髙詠有誰聴贈商州王使君銜命南來㑹郡堂却思朝裏接班行才雄猶是山城守道薄初為水部郎選勝相留開客館尋幽更引到僧房明朝從此辭君去獨出商闗路漸長寄令狐賔客勲名盡得國家傳退狎琴僧與酒仙還帶郡符經幾處暫辭台座已三年留司未到龍樓下拜表長懐玉案前秋日出城伊水好領誰相逐上閒船寄梅處士擾擾人間是與非官閒自覺省心機六行班裏身常下九列符中事亦稀市客慣曽賒賤藥家童驚見著新衣君今獨得}
   - {type: page-break, offset: 8, content: '', id: KR4c0053_WYG_005-8b, image: WYG1078/WYG1078-0039b.png}
   - {type: page-break, offset: 8, content: '', id: KR4c0053_WYG_005-9a, image: WYG1078/WYG1078-0039c.png}
@@ -73,13 +72,9 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl4}
   - {type: line-break, offset: 16, content: '', id: KR4c0053_SBCK_005-1a05}
-  - {type: substitution, offset: 17, original: 凈, replacement: 淨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3746}}
   - {type: variant, offset: 19, length: 1, content: 深, SBCK: 􅀷}
-  - {type: substitution, offset: 20, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
-  - {type: substitution, offset: 21, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4533}}
   - {type: variant, offset: 25, length: 1, content: 𨳩, SBCK: 􅄏}
   - {type: variant, offset: 25, length: 6, content: 𨳩卷簾無俗客, WYG: 過九龍灘山鄉祗有輸蕉户水鎮}
-  - {type: substitution, offset: 25, original: 𨳩, replacement: 開, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3591}}
   - {type: variant, offset: 32, length: 43, content: 只見雲來梅溪自愛新梅好行尋一徑斜不教人掃石恐損落來花茶嶺紫芽連白蘂初向嶺頭生自㸔家人摘, WYG: 多養鴨欄地僻}
   - {type: 'kr:newline', offset: 36, content: '
 
@@ -99,7 +94,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl8}
   - {type: line-break, offset: 60, content: '', id: KR4c0053_SBCK_005-1a09}
-  - {type: substitution, offset: 71, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3676}}
   - {type: variant, offset: 77, length: 25, content: 觸露行流杯渠渌酒白螺杯隨流去復囬似知人把䖏各向面前, WYG: ''}
   - {type: 'kr:newline', offset: 80, content: '
 
@@ -114,8 +108,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl11}
   - {type: line-break, offset: 83, content: '', id: KR4c0053_SBCK_005-1b02}
-  - {type: substitution, offset: 92, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3885}}
-  - {type: substitution, offset: 97, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
   - {type: 'kr:newline', offset: 103, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl12}
@@ -153,7 +145,6 @@ markers:
   - {type: variant, offset: 141, length: 1, content: 未, WYG: 闕}
   - {type: variant, offset: 142, length: 1, content: 散, WYG: 星}
   - {type: variant, offset: 143, length: 1, content: 㸔, WYG: 郎}
-  - {type: substitution, offset: 143, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3676}}
   - {type: variant, offset: 144, length: 1, content: 望, WYG: 雖}
   - {type: variant, offset: 145, length: 1, content: 酒, WYG: 去}
   - {type: variant, offset: 146, length: 1, content: 缸, WYG: 逺}
@@ -171,7 +162,6 @@ markers:
   - {type: line-break, offset: 150, content: '', id: KR4c0053_SBCK_005-1b08}
   - {type: variant, offset: 150, length: 1, content: 獨, WYG: 日}
   - {type: variant, offset: 152, length: 10, content: 千竿裏縁巖踏石層笋頭, WYG: 還}
-  - {type: substitution, offset: 155, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3587}}
   - {type: variant, offset: 163, length: 5, content: 欲出更不許, WYG: 送友}
   - {type: variant, offset: 169, length: 95, content: 登琵琶臺臺上綠羅春閑登不待人毎當休暇日着屐戴綸巾胡蘆沼曲沼春流滿新蒲映野鵝閒齋朝飯後拄杖遶行多隱月岫月岀深峰裏淸光夏亦寒每嫌西落疾不得到明看繡衣石榻山城無別味藥菜兼魚果時引繡衣人同來石上坐上, WYG: 盧處}
   - {type: 'kr:newline', offset: 170, content: '
@@ -183,10 +173,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl19}
   - {type: line-break, offset: 173, content: '', id: KR4c0053_SBCK_005-1b10}
-  - {type: substitution, offset: 175, original: 綠, replacement: 緑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4558}}
-  - {type: substitution, offset: 178, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4095}}
-  - {type: substitution, offset: 183, original: 毎, replacement: 每, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4509}}
-  - {type: substitution, offset: 188, original: 着, replacement: 著, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3761}}
   - {type: variant, offset: 189, length: 1, content: 屐, SBCK: 􅄚}
   - {type: 'kr:newline', offset: 193, content: '
 
@@ -201,8 +187,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl22}
   - {type: line-break, offset: 196, content: '', id: KR4c0053_SBCK_005-2a02}
-  - {type: substitution, offset: 207, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
-  - {type: substitution, offset: 213, original: 遶, replacement: 繞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0849}}
   - {type: 'kr:newline', offset: 216, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl23}
@@ -212,7 +196,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl24}
   - {type: line-break, offset: 219, content: '', id: KR4c0053_SBCK_005-2a04}
-  - {type: substitution, offset: 220, original: 岀, replacement: 出, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3195}}
   - {type: 'kr:newline', offset: 239, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl25}
@@ -228,16 +211,13 @@ markers:
   - {type: line-break, offset: 263, content: '', id: KR4c0053_SBCK_005-2a07}
   - {type: indent, offset: 263, content: 　　, id: KR4c0053_krp_005-bkkind14}
   - {type: variant, offset: 265, length: 12, content: 泉缾堦上一眼泉四邊靑石甃, WYG: 遊呉越羨君東去見殘梅}
-  - {type: substitution, offset: 266, original: 缾, replacement: 瓶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0988}}
   - {type: 'kr:newline', offset: 267, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl28}
   - {type: line-break, offset: 267, content: '', id: KR4c0053_SBCK_005-2a08}
-  - {type: substitution, offset: 267, original: 堦, replacement: 階, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0246}}
   - {type: variant, offset: 279, length: 5, content: 護淨僧添缾, WYG: 王孫獨未回呉苑夕陽明古堞越宫春草上髙臺波生逺水鴈初下風滿驛樓潮欲來試問漁舟看雪浪㡬多江燕荇花開留别㣲之干時久與本心違悟道深知前事非猶厭勞形辭郡印那能趂伴著朝衣五千言裏教知足三百篇中勸式㣲少室雲邊伊水畔比君較老合先歸送從弟刪東歸雲水東南兩月程貪歸慶節馬蹄輕春橋欲醉攀花別野路閒吟觸雨行詩價已髙猶失意禮司曽賞㑹成名舊山風月知應好莫過秋時不到京送李餘及第後歸蜀十年人好誦詩章今日成名出舉塲歸去唯}
   - {type: page-break, offset: 279, content: '', id: KR4c0053_WYG_005-20b, image: WYG1078/WYG1078-0045b.png}
   - {type: page-break, offset: 279, content: '', id: KR4c0053_WYG_005-21a, image: WYG1078/WYG1078-0045c.png}
-  - {type: substitution, offset: 283, original: 缾, replacement: 瓶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0988}}
   - {type: variant, offset: 285, length: 24, content: 盥漱送逺客憔悴逺行客殷勤欲别杯九星壇下路幾日見重, WYG: 新誌牒後}
   - {type: 'kr:newline', offset: 287, content: '
 
@@ -274,7 +254,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl35}
   - {type: line-break, offset: 336, content: '', id: KR4c0053_SBCK_005-2b04}
-  - {type: substitution, offset: 353, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'kr:newline', offset: 356, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl36}
@@ -294,8 +273,6 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl39}
   - {type: line-break, offset: 383, content: '', id: KR4c0053_SBCK_005-2b08}
-  - {type: substitution, offset: 386, original: 叅, replacement: 參, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3283}}
-  - {type: substitution, offset: 394, original: 塲, replacement: 場, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0143}}
   - {type: 'kr:newline', offset: 403, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl40}
@@ -328,9 +305,7 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl46}
   - {type: line-break, offset: 450, content: '', id: KR4c0053_SBCK_005-3a04}
-  - {type: substitution, offset: 456, original: 蕋, replacement: 蕊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1475}}
   - {type: variant, offset: 457, length: 1, content: 發, SBCK: 􅀤}
-  - {type: substitution, offset: 466, original: 着, replacement: 著, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3761}}
   - {type: 'kr:newline', offset: 470, content: '
 
       ', id: KR4c0053_krp_005-bkkkrnewl47}
@@ -349,4 +324,4 @@ markers:
 
       ', id: KR4c0053_krp_005-bkkkrnewl50}
   back: []
-hash: sha256:40d20a05b21c8fd24da85823e828670700fee0fc5966bc1d4af535f7ed772c2c
+hash: sha256:ed72aa7d136889e63ab869a6797517efa53ed46ca2a65614a7e04a3cf28594fd
